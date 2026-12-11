@@ -1,0 +1,13 @@
+
+# 这里由conftest提前读取
+# 被测服务基础地址：所有接口路径都以它为前缀,
+base_url: "https://jsonplaceholder.typicode.com"
+# 全局请求超时（秒）
+timeout: 10
+
+
+# 接口路径集中维护，用例里不再出现完整 URL
+endpoints:
+  post_detail: "1"              # 查询单篇帖子
+  post_comments: "1/comments"   # 查询指定帖子的评论列表
+  # create_post: "/posts"                # 创建帖子
